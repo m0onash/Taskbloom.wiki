@@ -1,0 +1,2 @@
+# TaskBloom — Sistema de Gestión de Tareas y Proyectos
+TaskBloom es una aplicación de gestión de tareas y proyectos diseñada para facilitar la organización, planificación y seguimiento de actividades individuales o colaborativas. Permite administrar tareas y subtareas, controlar sus estados, gestionar recordatorios por fecha límite y organizar actividades mediante diferentes criterios de ordenamiento y filtrado.
