@@ -22,3 +22,5 @@
 [Diagrama de secuencia observer](dsObserver)
 
 [Diagrama de secuencia strategy](dsStrategy)
+
+[Capturas de la app](capturas)
