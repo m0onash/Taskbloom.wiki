@@ -1,0 +1,6 @@
+## Problema del proyecto que motivo su uso:
+El problema radica en las dificultades que se presentan en la vida cotidiana al momento de organizar y administrar las actividades y responsabilidades. Cada día surgen nuevos trabajos, tareas o compromisos que deben cumplirse dentro de un tiempo determinado. De cualquier forma, en muchas ocasiones las personas no saben por dónde empezar, olvidan realizar ciertas actividades o simplemente encuentran una dificultad a la hora de distribuir su tiempo, a pesar e las recomendaciones y métodos de organización existentes.
+
+Esta situación puede provocar la acumulación de tareas pendientes, el incumplimiento de fechas limite, el aumento de estrés y una disminución drástica de la productividad. Además, cuando se trabaja en equipo, se genera confusión sobre las responsabilidades de cada integrante, dificultando el seguimiento de las diferentes actividades a realizar en el proyecto.
+
+Por esta razón, surge la necesidad de contar con una herramienta que facilite estos problemas, establecer prioridades, realizar seguimiento y recibir recordatorios. De esta manera se busca mejorar la administración y reducir las dificultades que se presentan al gestionar múltiples responsabilidades.
