@@ -1,6 +1,8 @@
 # Análisis 
 [Requisitos](Requisitos)
 
+[Problema](problema)
+
 [Diseño conceptual](disenoConceptual)
 
 [Diagrama casos de uso](diagramacasosdeuso)
